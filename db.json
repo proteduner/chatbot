@@ -1,0 +1,962 @@
+[
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-08-02T18:15:37.863Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "1",
+    "object_repr": "Quiste de calabacín y queso de cabra",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-08-02T18:40:18.515Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Ensalada César",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-08-02T18:51:29.244Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "3",
+    "object_repr": "Croquetas Caseras",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-08-02T18:57:02.027Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "4",
+    "object_repr": "Patatas bravas",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-08-02T18:58:02.528Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "1",
+    "object_repr": "Quiste de Calabacín y Queso de Cabra",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Nombre\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-08-02T19:04:38.000Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "5",
+    "object_repr": "Hamburguesa BBQ",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-08-02T19:07:50.464Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "6",
+    "object_repr": "Pizza Cuatro Quesos",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-08-02T19:12:35.104Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "6",
+    "object_repr": "Pizza Cuatro Quesos",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Descripcion\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-08-02T19:12:43.249Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "5",
+    "object_repr": "Hamburguesa BBQ",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Descripcion\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-08-02T19:12:48.670Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "4",
+    "object_repr": "Patatas bravas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Descripcion\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-08-02T19:13:14.308Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "2",
+    "object_repr": "Ensalada César",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Descripcion\", \"Ingredientes\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-08-02T19:17:32.861Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "7",
+    "object_repr": "Salmón fresco acompañado de verduras",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-08-02T19:23:19.625Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "8",
+    "object_repr": "Pasta carbonara",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2026-08-02T19:28:49.516Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "9",
+    "object_repr": "Risotto de Setas",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2026-08-02T19:29:12.869Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "9",
+    "object_repr": "Risotto de Setas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Imagen\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2026-08-02T19:30:49.965Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "9",
+    "object_repr": "Risotto de Setas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Precio\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2026-08-02T19:34:54.301Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "10",
+    "object_repr": "Tacos Mexicanos",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2026-08-02T20:32:51.598Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "11",
+    "object_repr": "Brownie con Helado",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2026-08-02T20:36:14.513Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "12",
+    "object_repr": "Tarta de Queso",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2026-08-02T20:40:08.344Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "13",
+    "object_repr": "Fruta Fresca",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2026-08-02T20:46:07.362Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "14",
+    "object_repr": "Agua Mineral 50 cl",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2026-08-02T20:52:08.852Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "15",
+    "object_repr": "Cerveza Artesanal",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2026-08-02T20:57:29.732Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "16",
+    "object_repr": "Coca-Cola",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2026-08-02T20:58:10.863Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "15",
+    "object_repr": "Cerveza Artesanal",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Descripcion\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2026-08-02T20:58:50.019Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "15",
+    "object_repr": "Cerveza Artesanal",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Descripcion\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2026-08-02T20:59:48.895Z",
+    "user": 1,
+    "content_type": 7,
+    "object_id": "1",
+    "object_repr": "Quiste de Calabacín y Queso de Cabra",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Descripcion\"]}}]"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 1,
+  "fields": {
+    "name": "Can add log entry",
+    "content_type": 1,
+    "codename": "add_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 2,
+  "fields": {
+    "name": "Can change log entry",
+    "content_type": 1,
+    "codename": "change_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 3,
+  "fields": {
+    "name": "Can delete log entry",
+    "content_type": 1,
+    "codename": "delete_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 4,
+  "fields": {
+    "name": "Can view log entry",
+    "content_type": 1,
+    "codename": "view_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 5,
+  "fields": {
+    "name": "Can add permission",
+    "content_type": 2,
+    "codename": "add_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 6,
+  "fields": {
+    "name": "Can change permission",
+    "content_type": 2,
+    "codename": "change_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 7,
+  "fields": {
+    "name": "Can delete permission",
+    "content_type": 2,
+    "codename": "delete_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 8,
+  "fields": {
+    "name": "Can view permission",
+    "content_type": 2,
+    "codename": "view_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 9,
+  "fields": {
+    "name": "Can add group",
+    "content_type": 3,
+    "codename": "add_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 10,
+  "fields": {
+    "name": "Can change group",
+    "content_type": 3,
+    "codename": "change_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 11,
+  "fields": {
+    "name": "Can delete group",
+    "content_type": 3,
+    "codename": "delete_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 12,
+  "fields": {
+    "name": "Can view group",
+    "content_type": 3,
+    "codename": "view_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 13,
+  "fields": {
+    "name": "Can add user",
+    "content_type": 4,
+    "codename": "add_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 14,
+  "fields": {
+    "name": "Can change user",
+    "content_type": 4,
+    "codename": "change_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 15,
+  "fields": {
+    "name": "Can delete user",
+    "content_type": 4,
+    "codename": "delete_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 16,
+  "fields": {
+    "name": "Can view user",
+    "content_type": 4,
+    "codename": "view_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 17,
+  "fields": {
+    "name": "Can add content type",
+    "content_type": 5,
+    "codename": "add_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 18,
+  "fields": {
+    "name": "Can change content type",
+    "content_type": 5,
+    "codename": "change_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 19,
+  "fields": {
+    "name": "Can delete content type",
+    "content_type": 5,
+    "codename": "delete_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 20,
+  "fields": {
+    "name": "Can view content type",
+    "content_type": 5,
+    "codename": "view_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 21,
+  "fields": {
+    "name": "Can add session",
+    "content_type": 6,
+    "codename": "add_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 22,
+  "fields": {
+    "name": "Can change session",
+    "content_type": 6,
+    "codename": "change_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 23,
+  "fields": {
+    "name": "Can delete session",
+    "content_type": 6,
+    "codename": "delete_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 24,
+  "fields": {
+    "name": "Can view session",
+    "content_type": 6,
+    "codename": "view_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 25,
+  "fields": {
+    "name": "Can add plato",
+    "content_type": 7,
+    "codename": "add_plato"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 26,
+  "fields": {
+    "name": "Can change plato",
+    "content_type": 7,
+    "codename": "change_plato"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 27,
+  "fields": {
+    "name": "Can delete plato",
+    "content_type": 7,
+    "codename": "delete_plato"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 28,
+  "fields": {
+    "name": "Can view plato",
+    "content_type": 7,
+    "codename": "view_plato"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$2rDyKOXYZGLsjSlXeNWUFC$ajJZzRG8R192V0savk46ZHpTyMRLe3UILE6iKogfMA4=",
+    "last_login": "2026-08-04T16:27:03.585Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@admin.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-02T16:52:48.832Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 1,
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 2,
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 3,
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 4,
+  "fields": {
+    "app_label": "auth",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 5,
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 6,
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 7,
+  "fields": {
+    "app_label": "bot",
+    "model": "plato"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "677gby22dx889qg36wflk15cz7jh715o",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGln-y6ak5wzWrneNA8iR4qRC3B0ipYD2zcx7iQzb2vI2eMkTibPQ4vS7IZQH9x3QHfptlmXu6zKh3BV50CGvM_Hzcrh_Bw1G-9ZQjdKsnCMLHoJxwRciw1YjhwqMET0gkgZHxNWyjamopI2KNTldxPsDBnc41Q:1wrHyp:7inAE-tGKQSmhKOE629WjPEkc5-3lltpsOKs63F3CnI",
+    "expire_date": "2026-08-18T16:27:03.589Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "avg5clwc1jeiipjptqgr3vvhxeobgkjr",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGln-y6ak5wzWrneNA8iR4qRC3B0ipYD2zcx7iQzb2vI2eMkTibPQ4vS7IZQH9x3QHfptlmXu6zKh3BV50CGvM_Hzcrh_Bw1G-9ZQjdKsnCMLHoJxwRciw1YjhwqMET0gkgZHxNWyjamopI2KNTldxPsDBnc41Q:1wqaje:WddH3SSBneTtv8pNapzZHTzvWCemrBqCruJeDxhv4bA",
+    "expire_date": "2026-08-16T18:16:30.242Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "t23fvygqj4pud6cfpoysubbeehsc2rh7",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGln-y6ak5wzWrneNA8iR4qRC3B0ipYD2zcx7iQzb2vI2eMkTibPQ4vS7IZQH9x3QHfptlmXu6zKh3BV50CGvM_Hzcrh_Bw1G-9ZQjdKsnCMLHoJxwRciw1YjhwqMET0gkgZHxNWyjamopI2KNTldxPsDBnc41Q:1wqaMv:_vRRdYZOrv9gy74KdmJIAQkapbyeDzoJRydm7JfjtoM",
+    "expire_date": "2026-08-16T17:53:01.839Z"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 1,
+  "fields": {
+    "nombre": "Quiste de Calabacín y Queso de Cabra",
+    "descripcion": "Tarta salada de masa crujiente con calabacín salteado, crema de huevo y queso de cabra rulo gratinado.",
+    "categoria": "PRI",
+    "precio": "9.15",
+    "calorias": 350,
+    "vegetariano": true,
+    "vegano": false,
+    "sin_gluten": false,
+    "picante": false,
+    "ingredientes": "masa quebrada, calabacín,  huevos, crema de leche, cebolla , sal, pimienta y nuez moscada",
+    "imagen": "platos/quiche_de_calabacin_y_queso_de_cabra.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 2,
+  "fields": {
+    "nombre": "Ensalada César",
+    "descripcion": "Lechuga acompañada de pollo a la plancha, queso parmesano y salsa César.",
+    "categoria": "ENT",
+    "precio": "8.50",
+    "calorias": 420,
+    "vegetariano": false,
+    "vegano": false,
+    "sin_gluten": true,
+    "picante": false,
+    "ingredientes": "lechuga, pollo, parmesano, tomate,salsa César",
+    "imagen": "platos/ensalada_cesar.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 3,
+  "fields": {
+    "nombre": "Croquetas Caseras",
+    "descripcion": "Croquetas cremosas de jamón ibérico.",
+    "categoria": "ENT",
+    "precio": "7.95",
+    "calorias": 380,
+    "vegetariano": false,
+    "vegano": false,
+    "sin_gluten": false,
+    "picante": false,
+    "ingredientes": "jamón, leche, harina",
+    "imagen": "platos/croquetas_de_jamon.jpeg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 4,
+  "fields": {
+    "nombre": "Patatas bravas",
+    "descripcion": "Patatas fritas con salsa brava.",
+    "categoria": "ENT",
+    "precio": "7.95",
+    "calorias": 510,
+    "vegetariano": true,
+    "vegano": true,
+    "sin_gluten": true,
+    "picante": true,
+    "ingredientes": "patatas, salsa brava",
+    "imagen": "platos/patatas_bravas.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 5,
+  "fields": {
+    "nombre": "Hamburguesa BBQ",
+    "descripcion": "Hamburguesa con carne de vacuno con queso cheddar y salsa barbacoa.",
+    "categoria": "PRI",
+    "precio": "13.95",
+    "calorias": 920,
+    "vegetariano": false,
+    "vegano": false,
+    "sin_gluten": false,
+    "picante": false,
+    "ingredientes": "ternera, queso, pan, lechuga ,tomate ,salsa BBQ",
+    "imagen": "platos/hamburguesa_bbq.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 6,
+  "fields": {
+    "nombre": "Pizza Cuatro Quesos",
+    "descripcion": "Pizza artesanal con mezcla de cuatro quesos.",
+    "categoria": "PRI",
+    "precio": "12.49",
+    "calorias": 870,
+    "vegetariano": true,
+    "vegano": false,
+    "sin_gluten": false,
+    "picante": false,
+    "ingredientes": "mozzarella, gorgonzola, parmesano, emmental",
+    "imagen": "platos/pizza_4_quesos.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 7,
+  "fields": {
+    "nombre": "Salmón fresco acompañado de verduras",
+    "descripcion": "Salmón fresco acompañado de verduras.",
+    "categoria": "PRI",
+    "precio": "15.95",
+    "calorias": 610,
+    "vegetariano": false,
+    "vegano": false,
+    "sin_gluten": true,
+    "picante": false,
+    "ingredientes": "salmón, verduras",
+    "imagen": "platos/salmon_plancha.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 8,
+  "fields": {
+    "nombre": "Pasta carbonara",
+    "descripcion": "Espaguetis con salsa carbonara tradicional.",
+    "categoria": "PRI",
+    "precio": "11.95",
+    "calorias": 760,
+    "vegetariano": false,
+    "vegano": false,
+    "sin_gluten": false,
+    "picante": false,
+    "ingredientes": "pasta, bacon, huevo, parmesano",
+    "imagen": "platos/pasta_carbonara.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 9,
+  "fields": {
+    "nombre": "Risotto de Setas",
+    "descripcion": "Arroz cremoso con setas y parmesano.",
+    "categoria": "PRI",
+    "precio": "9.50",
+    "calorias": 640,
+    "vegetariano": true,
+    "vegano": false,
+    "sin_gluten": false,
+    "picante": false,
+    "ingredientes": "arroz, setas, parmesano",
+    "imagen": "platos/risoto_setas.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 10,
+  "fields": {
+    "nombre": "Tacos Mexicanos",
+    "descripcion": "Tortillas de maíz rellenas de carne especiada.",
+    "categoria": "PRI",
+    "precio": "12.95",
+    "calorias": 700,
+    "vegetariano": false,
+    "vegano": false,
+    "sin_gluten": true,
+    "picante": true,
+    "ingredientes": "ternera, maíz, tortillas, salsa picante",
+    "imagen": "platos/tacos_mexicanos.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 11,
+  "fields": {
+    "nombre": "Brownie con Helado",
+    "descripcion": "Brownie de chocolate acompañado de helado de vainilla.",
+    "categoria": "POS",
+    "precio": "5.95",
+    "calorias": 540,
+    "vegetariano": true,
+    "vegano": false,
+    "sin_gluten": false,
+    "picante": false,
+    "ingredientes": "chocolate, mantequilla, helado",
+    "imagen": "platos/brownie_helado.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 12,
+  "fields": {
+    "nombre": "Tarta de Queso",
+    "descripcion": "Tarta de queso horneada con frutos rojos.",
+    "categoria": "POS",
+    "precio": "5.50",
+    "calorias": 470,
+    "vegetariano": true,
+    "vegano": false,
+    "sin_gluten": false,
+    "picante": false,
+    "ingredientes": "queso, galleta, frutos rojos",
+    "imagen": "platos/tarta_queso.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 13,
+  "fields": {
+    "nombre": "Fruta Fresca",
+    "descripcion": "Selección de fruta de temporada.",
+    "categoria": "POS",
+    "precio": "4.95",
+    "calorias": 180,
+    "vegetariano": true,
+    "vegano": true,
+    "sin_gluten": true,
+    "picante": false,
+    "ingredientes": "Fruta variada",
+    "imagen": "platos/fruta_fesca.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 14,
+  "fields": {
+    "nombre": "Agua Mineral 50 cl",
+    "descripcion": "Botella de agua mineral de 50 cl",
+    "categoria": "BEB",
+    "precio": "2.00",
+    "calorias": 0,
+    "vegetariano": true,
+    "vegano": true,
+    "sin_gluten": true,
+    "picante": false,
+    "ingredientes": "agua y sales minerales",
+    "imagen": "platos/agua.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 15,
+  "fields": {
+    "nombre": "Cerveza Artesanal",
+    "descripcion": "Cerveza rubia elaborada artesanalmente.",
+    "categoria": "BEB",
+    "precio": "3.80",
+    "calorias": 180,
+    "vegetariano": true,
+    "vegano": true,
+    "sin_gluten": false,
+    "picante": false,
+    "ingredientes": "malta, lúpulo",
+    "imagen": "platos/cerveza.jpg"
+  }
+},
+{
+  "model": "bot.plato",
+  "pk": 16,
+  "fields": {
+    "nombre": "Coca-Cola",
+    "descripcion": "Refresco de coca-cola con hielo.",
+    "categoria": "BEB",
+    "precio": "2.80",
+    "calorias": 180,
+    "vegetariano": true,
+    "vegano": true,
+    "sin_gluten": true,
+    "picante": false,
+    "ingredientes": "bebida carbonatada",
+    "imagen": "platos/cola.jpg"
+  }
+}
+]

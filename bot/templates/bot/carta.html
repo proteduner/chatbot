@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'bot/style.css' %}">
+
+    <script src="{% static 'bot/htmx.min.js' %}"></script>
+
+    <title>Carta del Restaurante</title>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Bienvenido</h1>
+
+    <nav class="barra">
+
+        <a href="#entrantes">Entrantes</a>
+
+        <a href="#platos">Platos</a>
+
+        <a href="#bebidas">Bebidas</a>
+
+        <a href="#postres">Postres</a>
+
+    </nav>
+
+</header>
+
+<h2>Nuestra carta</h2>
+
+
+
+
+
+<section id="entrantes">
+
+    <h3>Entrantes</h3>
+
+    <div class="grid-platos">
+
+        {% for e in entrantes %}
+
+        <article class="plato">
+
+            <h4>{{ e.nombre }} - {{ e.precio }} €</h4>
+
+            <img src="{{ e.imagen.url }}" alt="{{ e.nombre }}">
+
+            <p><strong>Ingredientes:</strong> {{ e.ingredientes }}</p>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+
+
+
+<section id="platos">
+
+    <h3>Platos</h3>
+
+    <div class="grid-platos">
+
+        {% for p in principales %}
+
+        <article class="plato">
+
+            <h4>{{ p.nombre }} - {{ p.precio }} €</h4>
+
+            <img src="{{ p.imagen.url }}" alt="{{ p.nombre }}">
+
+            <p><strong>Ingredientes:</strong> {{ p.ingredientes }}</p>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+
+
+
+<section id="bebidas">
+
+    <h3>Bebidas</h3>
+
+    <div class="grid-platos">
+
+        {% for b in bebidas %}
+
+        <article class="plato">
+
+            <h4>{{ b.nombre }} - {{ b.precio }} €</h4>
+
+            <img src="{{ b.imagen.url }}" alt="{{ b.nombre }}">
+
+            <p><strong>Ingredientes:</strong> {{ b.ingredientes }}</p>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+
+
+
+<section id="postres">
+
+    <h3>Postres</h3>
+
+    <div class="grid-platos">
+
+        {% for p in postres %}
+
+        <article class="plato">
+
+            <h4>{{ p.nombre }} - {{ p.precio }} €</h4>
+
+            <img src="{{ p.imagen.url }}" alt="{{ p.nombre }}">
+
+            <p><strong>Ingredientes:</strong> {{ p.ingredientes }}</p>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+
+
+
+<div id="chat" class="chat-flotante">
+
+    <div class="chat-header">
+
+        <span>Asistente IA</span>
+
+        <button type="button" id="toggleChat">−</button>
+
+    </div>
+
+
+
+    <div id="chatBody" class="chat-body">
+
+        {% include "bot/partials/mensaje_ia.html" with respuesta="¡Hola! Soy el asistente del restaurante. ¿En qué puedo ayudarte?" %}
+
+    </div>
+
+
+
+    <form
+
+        id="chatForm"
+
+        class="chat-form"
+
+        hx-post="{% url 'bot:chat' %}"
+
+        hx-target="#chatBody"
+
+        hx-swap="beforeend"
+
+        hx-on::before-request="añadirMensajeUsuario()"
+
+        hx-on::after-request="this.reset()"
+
+    >
+
+        {% csrf_token %}
+
+        <input
+
+            id="mensaje"
+
+            name="mensaje"
+
+            type="text"
+
+            placeholder="Escribe un mensaje..."
+
+            autocomplete="off"
+
+            required
+
+        >
+
+        <button type="submit">
+
+            ➤
+
+        </button>
+
+    </form>
+
+</div>
+
+<script>
+
+function añadirMensajeUsuario(){
+
+    const input = document.getElementById("mensaje");
+
+    const texto = input.value.trim();
+
+    if(texto === ""){
+        return;
+    }
+
+    const cuerpo = document.getElementById("chatBody");
+
+    //Mensaje del usuario
+
+    const mensajeUsuario = document.createElement("div");
+
+    mensajeUsuario.classList.add("mensaje");
+    mensajeUsuario.classList.add("usuario");
+
+    mensajeUsuario.textContent = texto;
+
+    cuerpo.appendChild(mensajeUsuario);
+
+    //Mensaje "Pensando..."
+
+    const pensando = document.createElement("div");
+
+    pensando.id = "thinking";
+
+    pensando.classList.add("mensaje");
+    pensando.classList.add("ia");
+
+    pensando.textContent = "Pensando...";
+
+    cuerpo.appendChild(pensando);
+
+    cuerpo.scrollTop = cuerpo.scrollHeight;
+
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const chat = document.getElementById("chat");
+    const boton = document.getElementById("toggleChat");
+
+    setTimeout(() => {
+        chat.classList.add("visible");
+    }, 2000);
+
+    boton.addEventListener("click", () => {
+
+        chat.classList.toggle("minimizado");
+
+        if (chat.classList.contains("minimizado")) {
+            boton.textContent = "+";
+        } else {
+            boton.textContent = "−";
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+
+</html>
