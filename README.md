@@ -2,7 +2,7 @@
 
 <img width="1848" height="976" alt="Captura desde 2026-08-08 10-45-29" src="https://github.com/user-attachments/assets/7c6b1ae7-eef1-4f46-b320-02ae540f8950" />
 
-El presente proyecto se centra en un chatbot que recomienda platos a los usuarios en función de sus necesidades. Entre ellas se encuentran el presupuesto máximo, las restricciones alimentarias y el grado de saciedad.
+El presente proyecto se centra en un chatbot asistente que recomienda platos a los usuarios en función de sus necesidades. Entre ellas se encuentran el presupuesto máximo, las restricciones alimentarias y el grado de saciedad.
 
 
 ## Funcionamiento
