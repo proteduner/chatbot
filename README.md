@@ -48,7 +48,7 @@ Para probarlo se necesita:
 2. Instalar y configurar Ollama.
 3. Abrir una terminal y clonar el respositorio.
 4. Situarnos dentro de repositorio mediante el comando cd.
-5. Crear un entorno virtual mediante el comando "python -m venv venv". (En linux si no funciona poniendo solo python probar con python3 para cualquier comando que quiera ejecutarse con este lenguaje.
+5. Crear un entorno virtual mediante el comando "python -m venv venv". (En linux si no funciona poniendo solo python probar con python3 para cualquier comando que quiera ejecutarse con este lenguaje).
 6. Activar el entorno:
    - Windows: venv\Scripts\activate
    - Linux: source venv/bin/activate
